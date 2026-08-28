@@ -1,3 +1,5 @@
+
+
 # great-data-building
 
 > ..with [dbt](https://www.getdbt.com/) :factory: & postgres :elephant:
@@ -31,7 +33,7 @@ First make sure to have the postgres database up & running:
 
 To install dbt into a Python 3 environment of your choice, run:
 
-`$ pip install dbt`
+`$ pip install dbt-postgres`
 
 Then define the directory of the project you want to run:
 
